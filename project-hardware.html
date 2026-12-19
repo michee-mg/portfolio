@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Diagnostics & Repair | Project Detail</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Michee Gerard</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html" style="color: var(--primary);">Projects</a></li>
+                    <li><a href="about.html">About & Experience</a></li>
+                    <li><button id="theme-toggle" class="btn btn-secondary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; background: var(--surface);">Dark Mode</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project Hero Image -->
+    <section style="padding: 0;">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Hardware Diagnostics Laboratory" style="width: 100%; height: 50vh; object-fit: cover; display: block;">
+    </section>
+
+    <!-- Project Content -->
+    <section class="fade-in-up">
+        <div class="container" style="max-width: 800px;">
+            <a href="projects.html" style="font-size: 0.9rem; margin-bottom: 2rem; display: inline-block;">&larr; Back to Projects Catalog</a>
+            
+            <h1 style="font-size: 2.5rem; color: var(--primary);">Hardware Diagnostics & Repair</h1>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem;">
+                <span class="badge">Hardware & Electronics</span>
+                <span class="badge">Circuit Troubleshooting</span>
+                <span class="badge">Data Recovery</span>
+            </div>
+            
+            <div style="background-color: var(--surface-alt); padding: 1.5rem; border-radius: var(--radius-card); margin-bottom: 3rem; border: 1px solid var(--outline-light);">
+                <h3 style="margin-bottom: 0.5rem;">Project Overview</h3>
+                <p style="margin: 0; color: var(--text-main);">Hands-on diagnosis and repair of consumer electronics, much of it my IB CAS project and the rest in my free time. The rule I work by: find the actual fault first, then decide honestly whether repair or replacement makes sense.</p>
+            </div>
+
+            <h2>Hard-Drive Data Recovery</h2>
+            <p>A laptop that kept lagging and crashing turned out to have a failing extra hard drive. I isolated the drive as the cause, scanned it and found faulty sectors at the start of the disk, then spent hours recovering the data from a disk that was about 85% full. Afterwards I partitioned the drive to exclude the faulty sectors so it could keep being used instead of going to landfill.</p>
+
+            <h2>Bringing a Laptop Back</h2>
+            <p>My brother's laptop went from 4 GB to 8 GB of DDR3L RAM and from Windows 10 to Windows 11 — despite a corrupted installation image and slow, metered internet. That meant building a bootable USB, working through updates, hunting down Bluetooth and camera drivers from Lenovo, and finishing with a BIOS update. A similar job for my aunt ended with a French Windows 10 install chosen to suit a fanless dual-core machine, after a partition merge damaged the original system.</p>
+
+            <h2>Repair — or Honestly, Replace</h2>
+            <p>Not every diagnosis ends in a repair. A steam cleaner with a weak 24 V ULKA solenoid pump and a flooded heating element was cleaned out, its escape valve put right, and it works again. But a cheap wireless mouse with a faulty oscillator, and a knockoff game controller with a worn-out trigger pad, were both diagnosed and deliberately not repaired: the parts and soldering would have cost more than a replacement. Knowing where that line sits is part of the job. My soldering today is through-hole work with an iron on standard-size components.</p>
+
+            <h2>Why It Matters</h2>
+            <p>Every recovered drive and revived laptop is one less device in landfill and one more system understood from the inside. That component-level habit — measure, isolate, decide — is what I now bring to Formula Student electronics and want to bring to an electronics production team.</p>
+            
+            <div style="margin-top: 4rem; text-align: center;">
+                <a href="projects.html" class="btn btn-primary">Explore My Other Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2 style="font-size: 1.5rem; color: var(--primary);">Michee Gerard Sindayirwanya</h2>
+            <p><a href="mailto:gerardsindayirwanya@gmail.com">gerardsindayirwanya@gmail.com</a> | <a href="https://www.linkedin.com/in/michee-gerard-sindayirwanya-983141283" target="_blank" rel="noopener">LinkedIn</a> | <a href="cv-michee-gerard-sindayirwanya.pdf" download>Download CV (PDF)</a></p>
+            <div style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+                &copy; 2026 Michee Gerard Sindayirwanya. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

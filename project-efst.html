@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EFST Command Electronics | Project Detail</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Michee Gerard</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html" style="color: var(--primary);">Projects</a></li>
+                    <li><a href="about.html">About & Experience</a></li>
+                    <li><button id="theme-toggle" class="btn btn-secondary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; background: var(--surface);">Dark Mode</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project Hero Image -->
+    <section style="padding: 0;">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Hardware Diagnostics Laboratory" style="width: 100%; height: 50vh; object-fit: cover; display: block;">
+    </section>
+
+    <!-- Project Content -->
+    <section class="fade-in-up">
+        <div class="container" style="max-width: 800px;">
+            <a href="projects.html" style="font-size: 0.9rem; margin-bottom: 2rem; display: inline-block;">&larr; Back to Projects Catalog</a>
+            
+            <h1 style="font-size: 2.5rem; color: var(--primary);">EFST Command Electronics</h1>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem;">
+                <span class="badge">Formula Student</span>
+                <span class="badge">EasyEDA</span>
+                <span class="badge">Wiring Harness</span>
+                <span class="badge">Since Sep–Oct 2026</span>
+            </div>
+            
+            <div style="background-color: var(--surface-alt); padding: 1.5rem; border-radius: var(--radius-card); margin-bottom: 3rem; border: 1px solid var(--outline-light);">
+                <h3 style="margin-bottom: 0.5rem;">Overview</h3>
+                <p style="margin: 0; color: var(--text-main);">Member of the Command Electronics department of the ECAM Formula Student Team (EFST) since September–October 2026. EFST is a young team, still developing its first car, which means the documentation I produce is the reference the rest of the team builds from.</p>
+            </div>
+
+            <h2>Mapping Every Board on the Car</h2>
+            <p>My first task, done solo in <strong>EasyEDA</strong>, was a deliverable mapping each PCB on the car — developed and in development — as blocks, with their power, sensor and shutdown-circuit pins identified and the connections between boards drawn out. Before you can wire a car, someone has to write down how every board talks to every other board.</p>
+
+            <h2>The Full-Vehicle Wiring Harness</h2>
+            <p>The second task extended the first: paired with a third-year teammate, I built the complete command-electronics wiring harness in <strong>draw.io</strong> — all PCBs, sensors, the Bamocar inverter, motors, switches and lights, wired together. We finished the first version on 17 December 2026; it will be merged with the power-electronics harness before competition.</p>
+
+            <h2>Discharge Analysis, Then a Discharge Board</h2>
+            <p>In December 2026 I contributed to a team investigation of the car's discharge and precharge behaviour — checking the inverter documentation, sizing the external discharge resistor so the high-voltage bus falls below 60 V within five seconds of a shutdown, and working through why the precharge voltage ceiling depends on a resistor divider. From <strong>January 2027</strong>, paired with the same teammate, I will develop the discharge PCB itself in EasyEDA.</p>
+
+            <h2>What I Am Honest About</h2>
+            <p>EasyEDA is the PCB tool I know — fairly comfortable, no complicated boards yet. My soldering is through-hole work with an iron. The discharge board is exactly the step that turns documentation experience into board-design experience, and it is why I want an operator internship in electronics production in summer 2027: to learn how boards are assembled, tested and integrated professionally.</p>
+            
+            <div style="margin-top: 4rem; text-align: center;">
+                <a href="projects.html" class="btn btn-primary">Explore My Other Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2 style="font-size: 1.5rem; color: var(--primary);">Michee Gerard Sindayirwanya</h2>
+            <p><a href="mailto:gerardsindayirwanya@gmail.com">gerardsindayirwanya@gmail.com</a> | <a href="https://www.linkedin.com/in/michee-gerard-sindayirwanya-983141283" target="_blank" rel="noopener">LinkedIn</a> | <a href="cv-michee-gerard-sindayirwanya.pdf" download>Download CV (PDF)</a></p>
+            <div style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+                &copy; 2026 Michee Gerard Sindayirwanya. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

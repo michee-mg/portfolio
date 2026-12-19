@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michee Gerard Sindayirwanya | Portfolio</title>
+    <meta name="description" content="Portfolio of Michee Gerard Sindayirwanya, first-year ECAM Engineering student at ECAM LaSalle, Lyon, and EFST Command Electronics member. Seeking an operator internship in electronics production, 12 July to 27 August 2027.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Initial Base Embedded Image Style overrides -->
+    <style>
+        .hero {
+            background-image: linear-gradient(var(--hero-overlay), var(--hero-overlay)), url('images/hero_michee.png');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Michee Gerard</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" style="color: var(--primary);">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html">About & Experience</a></li>
+                    <li><button id="theme-toggle" class="btn btn-secondary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; background: var(--surface);">Dark Mode</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-accent"></div>
+        <div class="container hero-content fade-in-up">
+            <h1>Rooted in Curiosity.<br>Engineered for Tomorrow.</h1>
+            <p>I'm a first-year student in the <strong>ECAM Engineering programme at ECAM LaSalle, Lyon</strong>, and a member of the Command Electronics department of the ECAM Formula Student Team (EFST). From PCB documentation and a full-vehicle wiring harness to hardware diagnostics and rural electrification surveying, I like understanding systems by building, wiring and fixing them. <strong>Seeking an operator internship in electronics production from 12 July to 27 August 2027.</strong></p>
+            <a href="projects.html" class="btn btn-primary">View My Work</a>
+            <a href="about.html" class="btn btn-secondary" style="margin-left: 1rem;">Meet the Engineer</a>
+            <a href="cv-michee-gerard-sindayirwanya.pdf" download class="btn btn-secondary" style="margin-left: 1rem;">Download CV</a>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="featured-projects" style="background-color: var(--surface-low);">
+        <div class="container">
+            <h2 class="fade-in-up">Selected Initiatives</h2>
+            <p class="fade-in-up" style="max-width: 600px; margin-bottom: 3rem;">Formula Student command electronics first, then field surveying, hands-on repair work and a presented startup concept.</p>
+            
+            <div class="grid-2">
+                <!-- EFST -->
+                <a href="project-efst.html" class="card fade-in-up" style="text-decoration: none; display: block; color: inherit;">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Electronic circuit board" class="card-img-top" loading="lazy">
+                    <span class="badge" style="margin-bottom: 1rem;">Formula Student · Since Sep–Oct 2026</span>
+                    <h3>EFST Command Electronics</h3>
+                    <p>EasyEDA block diagrams of every PCB on the car, the full-vehicle command-electronics wiring harness in draw.io (December 2026), and a discharge PCB to develop from January 2027.</p>
+                    <span style="color: var(--primary); font-family: var(--font-body); font-weight: 600;">Read case study &rarr;</span>
+                </a>
+
+                <!-- BECASE -->
+                <a href="project-becase.html" class="card fade-in-up" style="transition-delay: 0.1s; text-decoration: none; display: block; color: inherit;">
+                    <img src="images/becase_cover.png" alt="Environmental Surveyor" class="card-img-top" loading="lazy">
+                    <span class="badge" style="margin-bottom: 1rem;">Professional Experience · Jun–Nov 2025</span>
+                    <h3>Environmental Surveyor (BECASE)</h3>
+                    <p>Six months in rural Bujumbura on a rural electrification project: locating grid-layout pins with QField, surveying affected households with KoboCollect, and signing compensation contracts in the field.</p>
+                    <span style="color: var(--primary); font-family: var(--font-body); font-weight: 600;">Read case study &rarr;</span>
+                </a>
+
+                <!-- Repairs -->
+                <a href="project-hardware.html" class="card fade-in-up" style="text-decoration: none; display: block; color: inherit;">
+                    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80" alt="Hardware diagnostics and repair" class="card-img-top" loading="lazy">
+                    <span class="badge" style="margin-bottom: 1rem;">Hardware &amp; Electronics</span>
+                    <h3>Hardware Diagnostics &amp; Repair</h3>
+                    <p>Component-level diagnosis and repair-or-replace judgement: data recovered from a failing hard drive, a laptop brought back with a RAM upgrade and Windows 11, and faults I chose not to repair because replacement made more sense.</p>
+                    <span style="color: var(--primary); font-family: var(--font-body); font-weight: 600;">Read case study &rarr;</span>
+                </a>
+
+                <!-- Foodeese -->
+                <a href="project-foodeese.html" class="card fade-in-up" style="transition-delay: 0.1s; text-decoration: none; display: block; color: inherit;">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior" class="card-img-top" loading="lazy">
+                    <span class="badge" style="margin-bottom: 1rem;">Presented Concept · ECAM English Class</span>
+                    <h3>Foodeese</h3>
+                    <p>A dish-level restaurant review concept presented with a partner at an ECAM startup fair. A presented concept, not a live product — its figures are unproven assumptions.</p>
+                    <span style="color: var(--primary); font-family: var(--font-body); font-weight: 600;">Read case study &rarr;</span>
+                </a>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;" class="fade-in-up">
+                <a href="projects.html" class="btn btn-secondary">View Complete Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2 style="font-size: 1.5rem; color: var(--primary);">Michee Gerard Sindayirwanya</h2>
+            <p><a href="mailto:gerardsindayirwanya@gmail.com">gerardsindayirwanya@gmail.com</a> | <a href="https://www.linkedin.com/in/michee-gerard-sindayirwanya-983141283" target="_blank" rel="noopener">LinkedIn</a> | <a href="cv-michee-gerard-sindayirwanya.pdf" download>Download CV (PDF)</a></p>
+            <div style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+                &copy; 2026 Michee Gerard Sindayirwanya. All rights reserved.<br>
+                Based in Lyon, France. Available for an operator internship, 12 July – 27 August 2027.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
